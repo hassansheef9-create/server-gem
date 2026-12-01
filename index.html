@@ -105,7 +105,7 @@
       <div class="flex items-center gap-2 text-slate-700 font-bold">
         <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
         <span>حالة التفاعل:</span>
-        <span id="interactionStatusText" class="text-[#b91c1c] font-extrabold">جاهز — اكتب أسماء الفرق واختر الفئات ثم ابدأ سين جيم</span>
+        <span id="interactionStatusText" class="text-[#b91c1c] font-extrabold">جاهز — اختر الفئات والفرق ثم ابدأ سين جيم</span>
       </div>
       <div class="flex items-center gap-2">
         <span id="vaultQuickBadge" class="font-num px-2.5 py-0.5 rounded-full bg-[#ff5a36]/12 border border-[#ff5a36]/30 text-[#b91c1c] font-extrabold">
@@ -124,7 +124,7 @@
         </div>
         <div>
           <div class="flex items-center gap-2 flex-wrap">
-            <h1 id="sjGameTitleBadge" class="text-lg sm:text-2xl font-black text-white tracking-tight">سين جيم</h1>
+            <h1 id="sjGameTitleBadge" class="text-lg sm:text-2xl font-black text-white tracking-tight">ديوانية سين جيم</h1>
             <span class="px-2.5 py-0.5 rounded-full text-xs font-black bg-white text-[#b91c1c] shadow-sm">
               6×6 = 36 خانة
             </span>
@@ -155,7 +155,7 @@
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
           <div>
             <h2 class="text-xl sm:text-2xl font-black text-slate-900">إعداد الجلسة والفرق ووسائل المساعدة</h2>
-            <p class="text-xs sm:text-sm text-slate-500 font-bold mt-0.5">اكتب اسم اللعبة وأسماء الفريقين بنفسك، واختر 3 وسائل مساعدة لكل فريق من أصل 5 وسائل</p>
+            <p class="text-xs sm:text-sm text-slate-500 font-bold mt-0.5">حدد اسم اللعبة، أسماء الفريقين، واختر 3 وسائل مساعدة لكل فريق من أصل 5 وسائل</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <button type="button" id="sjOpenRosterBtn" class="px-3.5 py-2 rounded-full bg-slate-100 hover:bg-slate-200 border border-slate-300 text-xs sm:text-sm font-extrabold text-slate-800 cursor-pointer transition">
@@ -174,7 +174,7 @@
             </label>
             <span class="text-xs text-slate-500 font-bold">تقسيم عشوائي متوازن</span>
           </div>
-          <textarea id="sjRosterPlayersInput" rows="3" placeholder="مثال: لاعب 1، لاعب 2، لاعب 3، لاعب 4، لاعب 5، لاعب 6" class="w-full rounded-2xl bg-white border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 font-bold focus:outline-none focus:border-[#ff5a36]"></textarea>
+          <textarea id="sjRosterPlayersInput" rows="3" placeholder="مثال: حسن، علي، فيصل، خالد، محمد، سالم" class="w-full rounded-2xl bg-white border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 font-bold focus:outline-none focus:border-[#ff5a36]"></textarea>
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div id="sjRosterPreviewBox" class="text-xs text-slate-700 font-bold">لم يتم التقسيم بعد</div>
             <button type="button" id="sjApplyRosterSplitBtn" class="px-4 py-2 rounded-full bg-[#ff5a36] hover:bg-[#e54b28] text-white text-xs sm:text-sm font-black cursor-pointer transition">
@@ -187,7 +187,7 @@
           <div class="lg:col-span-4 rounded-2xl bg-[#f6f7fb] border border-slate-200 p-4 space-y-4">
             <div>
               <label for="sjGameNameInput" class="block text-xs font-black text-[#b91c1c] mb-1.5">اسم اللعبة</label>
-              <input id="sjGameNameInput" type="text" value="" placeholder="اكتب اسم اللعبة..." maxlength="45" class="w-full rounded-xl bg-white border border-slate-300 px-3.5 py-2.5 text-sm font-extrabold text-slate-900 focus:outline-none focus:border-[#ff5a36]" />
+              <input id="sjGameNameInput" type="text" value="ديوانية سين جيم" maxlength="45" class="w-full rounded-xl bg-white border border-slate-300 px-3.5 py-2.5 text-sm font-extrabold text-slate-900 focus:outline-none focus:border-[#ff5a36]" />
             </div>
 
             <div>
@@ -215,7 +215,7 @@
             </div>
             <div>
               <label for="team1NameInput" class="block text-xs font-bold text-slate-600 mb-1">اسم الفريق الأول</label>
-              <input id="team1NameInput" type="text" value="" placeholder="اكتب اسم الفريق الأول..." maxlength="25" class="w-full rounded-xl bg-white border border-slate-300 px-3.5 py-2 text-sm font-extrabold text-slate-900 focus:outline-none focus:border-[#ff5a36]" />
+              <input id="team1NameInput" type="text" value="الصقور" maxlength="25" class="w-full rounded-xl bg-white border border-slate-300 px-3.5 py-2 text-sm font-extrabold text-slate-900 focus:outline-none focus:border-[#ff5a36]" />
             </div>
             <div>
               <div class="text-xs font-bold text-slate-700 mb-2">اختر 3 وسائل مساعدة:</div>
@@ -230,7 +230,7 @@
             </div>
             <div>
               <label for="team2NameInput" class="block text-xs font-bold text-slate-600 mb-1">اسم الفريق الثاني</label>
-              <input id="team2NameInput" type="text" value="" placeholder="اكتب اسم الفريق الثاني..." maxlength="25" class="w-full rounded-xl bg-white border border-slate-300 px-3.5 py-2 text-sm font-extrabold text-slate-900 focus:outline-none focus:border-[#ff5a36]" />
+              <input id="team2NameInput" type="text" value="النمور" maxlength="25" class="w-full rounded-xl bg-white border border-slate-300 px-3.5 py-2 text-sm font-extrabold text-slate-900 focus:outline-none focus:border-[#b91c1c]" />
             </div>
             <div>
               <div class="text-xs font-bold text-slate-700 mb-2">اختر 3 وسائل مساعدة:</div>
@@ -313,7 +313,7 @@
                 <span id="team1TurnBadge" class="px-2.5 py-0.5 rounded-full text-xs font-black bg-[#ff5a36] text-white">
                   دور اللعب الآن
                 </span>
-                <h3 id="team1DisplayName" class="text-lg sm:text-xl font-black text-slate-900">الفريق الأول</h3>
+                <h3 id="team1DisplayName" class="text-lg sm:text-xl font-black text-slate-900">الصقور</h3>
               </div>
               <div id="team1ScoreValue" class="font-num text-2xl sm:text-3xl font-black text-[#ff5a36]">0</div>
             </div>
@@ -326,7 +326,7 @@
                 <span id="team2TurnBadge" class="hidden px-2.5 py-0.5 rounded-full text-xs font-black bg-[#b91c1c] text-white">
                   دور اللعب الآن
                 </span>
-                <h3 id="team2DisplayName" class="text-lg sm:text-xl font-black text-slate-900">الفريق الثاني</h3>
+                <h3 id="team2DisplayName" class="text-lg sm:text-xl font-black text-slate-900">النمور</h3>
               </div>
               <div id="team2ScoreValue" class="font-num text-2xl sm:text-3xl font-black text-[#b91c1c]">0</div>
             </div>
@@ -352,7 +352,7 @@
               سهل
             </span>
             <span id="qActiveTeamPill" class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-300 text-emerald-800 text-xs sm:text-sm font-black">
-              الدور: الفريق الأول
+              الدور: الصقور
             </span>
           </div>
 
@@ -426,16 +426,16 @@
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#ff5a36]/12 border border-[#ff5a36]/35 text-[#b91c1c] text-xs sm:text-sm font-black">
           نتيجة الجولة النهائية
         </div>
-        <h2 id="winnerAnnouncementTitle" class="text-2xl sm:text-4xl font-black text-slate-900">انتهت الجولة!</h2>
+        <h2 id="winnerAnnouncementTitle" class="text-2xl sm:text-4xl font-black text-slate-900">الفائز هو الصقور!</h2>
         <p id="winnerAnnouncementSub" class="text-sm text-slate-600 font-bold max-w-xl mx-auto"></p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
           <div class="rounded-2xl p-5 bg-[#f6f7fb] border-2 border-[#ff5a36]/40">
-            <div id="finalTeam1Name" class="text-base font-black text-[#ff5a36]">الفريق الأول</div>
+            <div id="finalTeam1Name" class="text-base font-black text-[#ff5a36]">الصقور</div>
             <div id="finalTeam1Score" class="font-num text-3xl sm:text-4xl font-black text-slate-900 mt-1">0</div>
           </div>
           <div class="rounded-2xl p-5 bg-[#f6f7fb] border-2 border-[#b91c1c]/35">
-            <div id="finalTeam2Name" class="text-base font-black text-[#b91c1c]">الفريق الثاني</div>
+            <div id="finalTeam2Name" class="text-base font-black text-[#b91c1c]">النمور</div>
             <div id="finalTeam2Score" class="font-num text-3xl sm:text-4xl font-black text-slate-900 mt-1">0</div>
           </div>
         </div>
@@ -1590,15 +1590,6 @@
       return `${now.getFullYear()}-W${String(weekNum).padStart(2, '0')}`;
     }
 
-    function shuffle(arr) {
-      const copy = arr.slice();
-      for (let i = copy.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [copy[i], copy[j]] = [copy[j], copy[i]];
-      }
-      return copy;
-    }
-
     function randomizeQuestionChoices(rawOptions, rawCorrectIndex) {
       const entries = rawOptions.map((text, origIdx) => ({
         text,
@@ -1635,17 +1626,17 @@
         timerId: null,
       },
       sj: {
-        gameName: 'سين جيم',
+        gameName: 'ديوانية سين جيم',
         difficultyMode: 'mixed',
         teams: [
           {
-            name: 'الفريق الأول',
+            name: 'الصقور',
             score: 0,
             selectedLifelines: ['twoAnswers', 'callFriend', 'trap'],
             usedLifelines: [],
           },
           {
-            name: 'الفريق الثاني',
+            name: 'النمور',
             score: 0,
             selectedLifelines: ['twoAnswers', 'hole', 'rest'],
             usedLifelines: [],
@@ -1674,6 +1665,15 @@
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
         .replace(/'/g, '&#39;');
+    }
+
+    function shuffle(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
     }
 
     function computeFingerprint(questionText, categoryId) {
@@ -2255,15 +2255,15 @@
 
       const t1Input = document.getElementById('team1NameInput');
       const t2Input = document.getElementById('team2NameInput');
-      if (t1Input && !t1Input.value.trim()) t1Input.value = 'الفريق الأول';
-      if (t2Input && !t2Input.value.trim()) t2Input.value = 'الفريق الثاني';
+      if (t1Input) t1Input.value = g1[0] || 'الفريق الأول';
+      if (t2Input) t2Input.value = g2[0] || 'الفريق الثاني';
 
       const preview = document.getElementById('sjRosterPreviewBox');
       if (preview) {
-        preview.textContent = `الفريق الأول (${g1.length}): ${g1.join('، ')} | الفريق الثاني (${g2.length}): ${g2.join('، ')}`;
+        preview.textContent = `الفريق 1 (${g1.length}): ${g1.join('، ')} | الفريق 2 (${g2.length}): ${g2.join('، ')}`;
       }
       sfx.correct();
-      showToast('تم تقسيم اللاعبين وتحديث قائمة الفرق', 'success');
+      showToast('تم تقسيم اللاعبين وتحديث أسماء الفريقين', 'success');
     }
 
     function closeWhoAnsweredModal() {
@@ -2294,7 +2294,7 @@
     }
 
     function syncTeamsFromInputs() {
-      const gName = (document.getElementById('sjGameNameInput')?.value || '').trim() || 'سين جيم';
+      const gName = (document.getElementById('sjGameNameInput')?.value || '').trim() || 'ديوانية سين جيم';
       const diffMode = document.getElementById('sjDifficultySelect')?.value || 'mixed';
       const t1Name = (document.getElementById('team1NameInput')?.value || '').trim() || 'الفريق الأول';
       const t2Name = (document.getElementById('team2NameInput')?.value || '').trim() || 'الفريق الثاني';
@@ -3240,7 +3240,7 @@
       const gameNameInput = document.getElementById('sjGameNameInput');
       if (gameNameInput) {
         gameNameInput.addEventListener('input', (e) => {
-          const val = e.target.value.trim() || 'سين جيم';
+          const val = e.target.value.trim() || 'ديوانية سين جيم';
           appState.sj.gameName = val;
           document.getElementById('sjGameTitleBadge').textContent = val;
         });
